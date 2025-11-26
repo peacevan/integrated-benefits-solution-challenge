@@ -1,0 +1,19 @@
+# Root .gitignore for the repository
+
+# Java / Maven
+/backend-module/target/
+/ejb-module/target/
+
+# Generic build outputs
+**/target/
+
+# Node
+/node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+.vscode/
